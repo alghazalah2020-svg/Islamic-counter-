@@ -1,0 +1,6 @@
+{
+  "name": "Smart Tasbeeh & Quran",
+  "description": "Premium All-in-One Islamic Smart Tasbeeh ring integration, Custom Azkar library, Prayer times with Sunni calculation systems, Complete Quran, and and live Qibla Compass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
